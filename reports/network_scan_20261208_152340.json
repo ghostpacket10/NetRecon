@@ -1,0 +1,25 @@
+{
+    "tool": "NetRecon V3",
+    "scan_time_utc": "2026-12-08T15:23:40.665712+00:00",
+    "network": "127.0.0.1/32",
+    "active_hosts": 1,
+    "results": [
+        {
+            "ip": "127.0.0.1",
+            "hostname": "i3-7020U",
+            "status": "active",
+            "open_ports": [
+                {
+                    "port": 135,
+                    "state": "open",
+                    "service": "epmap"
+                },
+                {
+                    "port": 445,
+                    "state": "open",
+                    "service": "microsoft-ds"
+                }
+            ]
+        }
+    ]
+}

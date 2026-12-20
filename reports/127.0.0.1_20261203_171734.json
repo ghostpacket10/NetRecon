@@ -1,0 +1,40 @@
+{
+    "tool": "NetRecon V2",
+    "scan_time_utc": "2026-12-03T11:47:34.674949+00:00",
+    "target": "127.0.0.1",
+    "open_ports_found": 2,
+    "results": [
+        {
+            "ip": "127.0.0.1",
+            "port": 135,
+            "state": "open",
+            "service": "epmap",
+            "protocol": "TCP",
+            "http_status": "",
+            "http_headers": {},
+            "server": "",
+            "banner": "",
+            "tls": false,
+            "tls_version": "",
+            "certificate_subject": "",
+            "certificate_issuer": "",
+            "certificate_expiry": ""
+        },
+        {
+            "ip": "127.0.0.1",
+            "port": 445,
+            "state": "open",
+            "service": "microsoft-ds",
+            "protocol": "TCP",
+            "http_status": "",
+            "http_headers": {},
+            "server": "",
+            "banner": "",
+            "tls": false,
+            "tls_version": "",
+            "certificate_subject": "",
+            "certificate_issuer": "",
+            "certificate_expiry": ""
+        }
+    ]
+}

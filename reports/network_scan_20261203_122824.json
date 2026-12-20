@@ -1,0 +1,63 @@
+{
+    "tool": "NetRecon V3",
+    "scan_time_utc": "2026-12-03T12:28:24.966358+00:00",
+    "network": "192.168.0.0/24",
+    "active_hosts": 3,
+    "results": [
+        {
+            "ip": "192.168.0.1",
+            "hostname": "Unknown",
+            "status": "active",
+            "open_ports": [
+                {
+                    "port": 22,
+                    "state": "open",
+                    "service": "ssh"
+                },
+                {
+                    "port": 53,
+                    "state": "open",
+                    "service": "domain"
+                },
+                {
+                    "port": 80,
+                    "state": "open",
+                    "service": "http"
+                },
+                {
+                    "port": 443,
+                    "state": "open",
+                    "service": "https"
+                }
+            ]
+        },
+        {
+            "ip": "192.168.0.135",
+            "hostname": "i3-7020U",
+            "status": "active",
+            "open_ports": [
+                {
+                    "port": 135,
+                    "state": "open",
+                    "service": "epmap"
+                },
+                {
+                    "port": 139,
+                    "state": "open",
+                    "service": "netbios-ssn"
+                },
+                {
+                    "port": 445,
+                    "state": "open",
+                    "service": "microsoft-ds"
+                }
+            ]
+        },
+        {
+            "ip": "192.168.0.211",
+            "hostname": "Unknown",
+            "status": "active",
+            "open_ports": []
+        }
+    ]
+}

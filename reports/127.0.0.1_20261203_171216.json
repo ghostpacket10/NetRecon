@@ -1,0 +1,15 @@
+{
+    "tool": "NetRecon",
+    "scan_time_utc": "2026-12-03T11:42:16.502262+00:00",
+    "target": "127.0.0.1",
+    "open_ports_found": 1,
+    "results": [
+        {
+            "ip": "127.0.0.1",
+            "port": 8080,
+            "state": "open",
+            "service": "unknown",
+            "banner": "HTTP/1.0 200 OK\r\nServer: SimpleHTTP Python/3.15.2\r\nDate: Thu, 03 Dec 2026 11:42:16 GMT\r\nContent-type: text/html; charset=utf-8\r\nContent-Length: 2385"
+        }
+    ]
+}

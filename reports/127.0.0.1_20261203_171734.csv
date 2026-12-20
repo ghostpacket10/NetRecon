@@ -1,0 +1,3 @@
+ip,port,state,service,protocol,http_status,server,banner,tls,tls_version,certificate_subject,certificate_issuer,certificate_expiry
+127.0.0.1,135,open,epmap,TCP,,,,False,,,,
+127.0.0.1,445,open,microsoft-ds,TCP,,,,False,,,,

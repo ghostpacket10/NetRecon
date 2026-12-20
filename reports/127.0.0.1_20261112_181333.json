@@ -1,0 +1,22 @@
+{
+    "tool": "NetRecon",
+    "scan_time_utc": "2026-11-12T12:43:33.863034+00:00",
+    "target": "127.0.0.1",
+    "open_ports_found": 2,
+    "results": [
+        {
+            "ip": "127.0.0.1",
+            "port": 135,
+            "state": "open",
+            "service": "epmap",
+            "banner": ""
+        },
+        {
+            "ip": "127.0.0.1",
+            "port": 445,
+            "state": "open",
+            "service": "microsoft-ds",
+            "banner": ""
+        }
+    ]
+}

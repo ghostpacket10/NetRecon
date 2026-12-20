@@ -1,0 +1,2 @@
+ip,port,state,service,protocol,http_status,server,banner,tls,tls_version,certificate_subject,certificate_issuer,certificate_expiry
+127.0.0.1,8080,open,unknown,HTTP,HTTP/1.0 200 OK,SimpleHTTP Python/3.15.2,,False,,,,
